@@ -1,12 +1,12 @@
 ### Hi there 👋
 
-I'm an Analyst/Programmer with a test background working in Chichester, United Kingdom.
+I'm James, an Analyst/Programmer at **novium** with a test background working in Chichester, UK.
 
-BIO
+About Me
 
-- 🔭 I’m currently working at **Direct Life**
-- ⚙️ I regulary use: `C#`, `html`, `css`, `jQuery`, `C#`, `SQL`, `Selenium`, `canopy`
-- 🌱 I’m currently learning `Vue 3`
-- 🌍 I would be interested in collaborating on anything that sparks my interest (music/video game projects)
+- 🔭 Currently building insurance software at **novium**
+- 💻 Core technologies: `.NET (C#, F#)`, `Vue.js`, `SQL Server`
+- 🛠️ Tools: `Azure DevOps`, `Jira`, `Git`
+- 🌱 Interested in AI-assisted development, software architecture and automation
 - 📫 Reach me: jameshenryaslett@gmail.com
-- ⚡ Fun fact: Drums and coffee are life
+- ⚡ Fun fact: Drums and coffee are life ☕🥁
